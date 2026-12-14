@@ -1,6 +1,6 @@
 import os,bisect
 a=os.listdir('/input')[0];d=[*map(int,open('/input/'+a).read().split())];p=1;o=[]
-while p<len(d):
+while d[p:]:
  t=[];n=d[p];p+=1
  for x in d[p:p+n]:
   j=bisect.bisect_left(t,x);t[j:j+1]=[x]
